@@ -1,6 +1,5 @@
-## Welcome to the python_learning wiki!
+Welcome to the python_learning wiki!
 
-## ## Goals are 
 
 * Language Fundamentals
 * Operators
